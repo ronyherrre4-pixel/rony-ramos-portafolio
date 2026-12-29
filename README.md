@@ -1,2 +1,2 @@
 # rony-ramos-portafolio
-Aula virtua uros chulluni.
+Aula virtual uros chulluni.
